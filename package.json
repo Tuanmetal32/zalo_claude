@@ -1,0 +1,17 @@
+{
+  "name": "zalo-claude",
+  "version": "1.0.0",
+  "description": "Liên kết một tài khoản Zalo với Claude Code: nhắn tin Zalo để hỏi Claude, việc nguy hiểm phải được chủ duyệt qua Zalo.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "login": "node src/login.mjs",
+    "uid": "node src/find-uid.mjs",
+    "start": "node src/bot.mjs",
+    "send": "node src/send.mjs"
+  },
+  "dependencies": {
+    "qrcode-terminal": "^0.12.0",
+    "zca-js": "^2.4.0"
+  }
+}

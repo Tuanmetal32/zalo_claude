@@ -1,0 +1,10 @@
+{
+  "ownerUid": "",
+  "ownerName": "Chủ nhân",
+  "mode": "approval",
+  "model": "sonnet",
+  "cwd": "~",
+  "approvalTimeoutSec": 240,
+  "systemPrompt": "",
+  "deny": []
+}

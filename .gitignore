@@ -1,0 +1,8 @@
+node_modules/
+# phiên đăng nhập và dữ liệu chạy nằm ngoài repo (~/.zalo_claude/<tên>/), các dòng dưới đây chỉ phòng khi lỡ đặt trong repo
+credentials.json
+qr*.png
+chat/
+approvals/
+*.log
+.env*

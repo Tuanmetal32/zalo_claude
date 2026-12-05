@@ -1,0 +1,17 @@
+# Dịch vụ systemd (người dùng) cho từng hồ sơ Zalo: zalo-claude@<tên hồ sơ>.service
+# Cài bằng ./install-service.sh <tên hồ sơ>  (script thay __DIR__ và __NODE__ rồi chép vào ~/.config/systemd/user/)
+[Unit]
+Description=Zalo <-> Claude Code (hồ sơ %i)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=__DIR__
+ExecStart=__NODE__ src/bot.mjs --profile %i
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=default.target
